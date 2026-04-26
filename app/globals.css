@@ -1,0 +1,272 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Print styles for PDF export - A4 optimized */
+@media print {
+  /* Hide elements that shouldn't appear in PDF */
+  .print\\:hidden {
+    display: none !important;
+  }
+
+  /* A4 page setup with proper margins */
+  @page {
+    size: A4;
+    margin: 15mm 20mm;
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+  }
+
+  /* Reset body for A4 print */
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    background: white !important;
+    font-size: 12pt;
+    line-height: 1.4;
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+  }
+
+  /* Main container for A4 */
+  .cv-container {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    background: white !important;
+    min-height: auto !important;
+  }
+
+  /* Remove outer container padding */
+  .min-h-screen {
+    min-height: auto !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  /* Adjust header for A4 */
+  .bg-slate-800 {
+    background-color: #1e293b !important;
+    color: white !important;
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+    padding: 15mm 20mm !important;
+    margin: -15mm -20mm 5mm -20mm !important;
+  }
+
+  /* Content padding for A4 */
+  .p-8 {
+    padding: 0 !important;
+  }
+
+  /* Section spacing for A4 */
+  .mb-8 {
+    margin-bottom: 4mm !important;
+  }
+
+  .mb-6 {
+    margin-bottom: 3mm !important;
+  }
+
+  .mb-4 {
+    margin-bottom: 2mm !important;
+  }
+
+  /* Text sizing for A4 */
+  h1 {
+    font-size: 18pt !important;
+    margin-bottom: 2mm !important;
+  }
+
+  h2 {
+    font-size: 14pt !important;
+    margin-bottom: 2mm !important;
+  }
+
+  h3 {
+    font-size: 12pt !important;
+    margin-bottom: 1mm !important;
+  }
+
+  h4 {
+    font-size: 11pt !important;
+    margin-bottom: 1mm !important;
+  }
+
+  /* Body text for A4 */
+  p,
+  span,
+  li {
+    font-size: 10pt !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Small text for A4 */
+  .text-sm {
+    font-size: 9pt !important;
+  }
+
+  .text-xs {
+    font-size: 8pt !important;
+  }
+
+  /* Ensure background colors print correctly */
+  .bg-gray-50,
+  .bg-gray-100 {
+    background-color: #f8f9fa !important;
+    -webkit-print-color-adjust: exact;
+    color-adjust: exact;
+  }
+
+  /* Timeline and borders */
+  .border-l-4,
+  .border-l-2 {
+    border-left-width: 2pt !important;
+  }
+
+  .border-b-2 {
+    border-bottom-width: 1pt !important;
+  }
+
+  /* Hide SVG icons in print to avoid rendering issues */
+  svg {
+    display: none !important;
+  }
+
+  /* Replace icons with text indicators */
+  a[href^="tel:"]:before {
+    content: "📞 ";
+  }
+
+  a[href^="mailto:"]:before {
+    content: "✉️ ";
+  }
+
+  a[href*="maps"]:before {
+    content: "📍 ";
+  }
+
+  a[href*="github"]:before {
+    content: "🔗 ";
+  }
+
+  /* Optimize spacing for A4 */
+  .space-y-8 > * + * {
+    margin-top: 3mm !important;
+  }
+
+  .space-y-6 > * + * {
+    margin-top: 2mm !important;
+  }
+
+  .space-y-4 > * + * {
+    margin-top: 1.5mm !important;
+  }
+
+  .space-y-2 > * + * {
+    margin-top: 1mm !important;
+  }
+
+  .space-y-1 > * + * {
+    margin-top: 0.5mm !important;
+  }
+
+  /* Gap adjustments for A4 */
+  .gap-4 {
+    gap: 2mm !important;
+  }
+
+  .gap-3 {
+    gap: 1.5mm !important;
+  }
+
+  .gap-2 {
+    gap: 1mm !important;
+  }
+
+  /* Padding adjustments for A4 */
+  .p-6 {
+    padding: 3mm !important;
+  }
+
+  .p-4 {
+    padding: 2mm !important;
+  }
+
+  .px-3 {
+    padding-left: 1.5mm !important;
+    padding-right: 1.5mm !important;
+  }
+
+  .py-1 {
+    padding-top: 0.5mm !important;
+    padding-bottom: 0.5mm !important;
+  }
+
+  /* Ensure proper page breaks */
+  .print-page-break {
+    page-break-before: always;
+  }
+
+  /* Avoid breaking inside important sections */
+  .print-avoid-break {
+    page-break-inside: avoid;
+  }
+
+  /* Timeline dots sizing for A4 */
+  .w-5.h-5 {
+    width: 3mm !important;
+    height: 3mm !important;
+  }
+
+  .w-4.h-4 {
+    width: 2.5mm !important;
+    height: 2.5mm !important;
+  }
+
+  .w-3.h-3 {
+    width: 2mm !important;
+    height: 2mm !important;
+  }
+
+  .w-2.h-2 {
+    width: 1.5mm !important;
+    height: 1.5mm !important;
+  }
+
+  /* Optimize for single page if possible */
+  .cv-container {
+    page-break-inside: avoid;
+  }
+
+  /* Ensure all colors print */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide modal and overlays */
+  .fixed {
+    display: none !important;
+  }
+
+  /* Show only the CV content */
+  .cv-container {
+    display: block !important;
+  }
+}
+
+/* Additional A4 specific styles */
+@media print and (max-width: 210mm) {
+  .cv-container {
+    transform: scale(0.95);
+    transform-origin: top left;
+  }
+}
