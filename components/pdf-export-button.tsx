@@ -32,7 +32,8 @@ export function PDFExportButton({ componentRef }: PDFExportButtonProps) {
           className="bg-slate-800 hover:bg-slate-700 text-white px-4 py-2 rounded-lg shadow-lg transition-colors duration-200 flex items-center gap-2 print:hidden"
         >
           <DocumentDownload size="18" color="#ffffff" />
-          <span className="text-sm font-medium">Export PDF (A4)</span>
+          {/* Export PDF (A4) */}
+          <span className="text-sm font-medium">Xuất PDF (A4)</span>
         </button>
       </div>
     </>

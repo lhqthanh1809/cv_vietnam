@@ -12,7 +12,7 @@ import {
   education,
   personalProjects,
   additionalInfo,
-} from "@/data/cv-data";
+} from "@/data/cv-data.vi";
 import { forwardRef } from "react";
 
 const CVContent = forwardRef<HTMLDivElement>((_, ref) => {

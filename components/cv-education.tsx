@@ -7,7 +7,8 @@ interface CVEducationProps {
 export function CVEducation({ education }: CVEducationProps) {
   return (
     <section className="mb-8">
-      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">EDUCATION</h2>
+      {/* EDUCATION */}
+      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">HỌC VẤN</h2>
 
       <div className="mb-4">
         <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">

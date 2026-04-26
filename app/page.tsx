@@ -17,7 +17,7 @@ export default function CVPage() {
   return (
     <div className={`min-h-screen bg-gray-50 py-8 ${merriweather.className}`}>
       {/* PDF Export Button */}
-      <PDFExportButton componentRef={cvContentRef} />
+      {/* <PDFExportButton componentRef={cvContentRef} /> */}
 
       <CVContent ref={cvContentRef}/>
     </div>

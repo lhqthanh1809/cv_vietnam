@@ -7,38 +7,45 @@ interface CVAdditionalInfoProps {
 export function CVAdditionalInfo({ additionalInfo }: CVAdditionalInfoProps) {
   return (
     <section>
+      {/* ADDITIONAL INFORMATION */}
       <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">
-        ADDITIONAL INFORMATION
+        THÔNG TIN BỔ SUNG
       </h2>
 
       <div className="space-y-3">
         <div>
-          <span className="font-medium text-slate-700">Programming Languages: </span>
+          {/* Programming Languages: */}
+          <span className="font-medium text-slate-700">Ngôn ngữ lập trình: </span>
           <span className="text-gray-700">{additionalInfo.programmingLanguages}</span>
         </div>
 
         <div>
-          <span className="font-medium text-slate-700">Frameworks, Libraries and CMS: </span>
+          {/* Frameworks, Libraries and CMS: */}
+          <span className="font-medium text-slate-700">Framework, Thư viện và CMS: </span>
           <span className="text-gray-700">{additionalInfo.frameworks}</span>
         </div>
 
         <div>
-          <span className="font-medium text-slate-700">Networking: </span>
+          {/* Networking: */}
+          <span className="font-medium text-slate-700">Mạng máy tính: </span>
           <span className="text-gray-700">{additionalInfo.networking}</span>
         </div>
 
         <div>
-          <span className="font-medium text-slate-700">Languages: </span>
+          {/* Languages: */}
+          <span className="font-medium text-slate-700">Ngoại ngữ: </span>
           <span className="text-gray-700">{additionalInfo.languages}</span>
         </div>
 
         <div>
-          <span className="font-medium text-slate-700">Certifications: </span>
+          {/* Certifications: */}
+          <span className="font-medium text-slate-700">Chứng chỉ: </span>
           <span className="text-gray-700">{additionalInfo.certifications}</span>
         </div>
 
         <div>
-          <span className="font-medium text-slate-700">Awards/Activities: </span>
+          {/* Awards/Activities: */}
+          <span className="font-medium text-slate-700">Giải thưởng/Hoạt động: </span>
           <span className="text-gray-700">{additionalInfo.awards}</span>
         </div>
       </div>

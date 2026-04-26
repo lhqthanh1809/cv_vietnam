@@ -19,7 +19,8 @@ export function CVPersonalProjects({ projects }: CVPersonalProjectsProps) {
 
   return (
     <section className="mb-8">
-      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">PERSONAL PROJECTS</h2>
+      {/* PERSONAL PROJECTS */}
+      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">DỰ ÁN CÁ NHÂN</h2>
 
       <div className="space-y-8">
         {projects.map((project, index) => (
@@ -32,17 +33,20 @@ export function CVPersonalProjects({ projects }: CVPersonalProjectsProps) {
             </div>
 
             <div className="mb-4">
-              <span className="text-sm font-medium text-slate-700">Technologies: </span>
+              {/* Technologies: */}
+              <span className="text-sm font-medium text-slate-700">Công nghệ: </span>
               <span className="text-sm text-gray-600">{project.technologies}</span>
             </div>
 
             <div className="mb-4">
-              <h4 className="text-sm font-medium text-slate-700 mb-2">Description:</h4>
+              {/* Description: */}
+              <h4 className="text-sm font-medium text-slate-700 mb-2">Mô tả:</h4>
               <p className="text-gray-700 leading-relaxed text-justify">{project.description}</p>
             </div>
 
             <div className="mb-4">
-              <h4 className="text-sm font-medium text-slate-700 mb-2">Key Improvements:</h4>
+              {/* Key Improvements: */}
+              <h4 className="text-sm font-medium text-slate-700 mb-2">Đóng góp chính:</h4>
               <ul className="space-y-1">
                 {project.keyImprovements.map((improvement, improvementIndex) => (
                   <li key={improvementIndex} className="flex items-start">

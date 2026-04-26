@@ -7,7 +7,8 @@ interface CVWorkExperienceProps {
 export function CVWorkExperience({ workExperience }: CVWorkExperienceProps) {
   return (
     <section className="mb-8">
-      <h2 className="text-2xl font-bold text-slate-800 mb-6 border-b-2 border-slate-200 pb-2">WORK EXPERIENCE</h2>
+      {/* WORK EXPERIENCE */}
+      <h2 className="text-2xl font-bold text-slate-800 mb-6 border-b-2 border-slate-200 pb-2">KINH NGHIỆM LÀM VIỆC</h2>
 
       <div className="relative">
         {/* Timeline line */}
