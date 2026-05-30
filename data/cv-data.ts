@@ -1,68 +1,69 @@
-import type { ContactInfo, WorkExperience, Education, AdditionalInfo, Project } from "@/types/cv"
+import type { ContactInfo, WorkExperience, Education, AdditionalInfo, Project, SectionLabels } from "@/types/cv"
+
 
 export const contactInfo: ContactInfo = {
   name: "Le Hoang Quoc Thanh",
-  address: "04 Cau Ao 5, Dien Son, Dien Khanh, Khanh Hoa",
+  address: "04 Cau Ao 5, Dien Dien, Khanh Hoa",
   phone: "0935826194",
   email: "lhqthanh1809@gmail.com",
   github: "https://github.com/lhqthanh1809",
 }
 
-export const summary = `Software Engineer with a strong foundation in programming, software development, and problem-solving skills. Experienced in hands-on projects and team collaboration, proficient in popular programming languages such as PHP, Java, Python, and C/C++. Demonstrates analytical thinking, quick learning abilities, and a passion for creating high-quality software products. Actively participates in technology competitions, workshops, and thrives in dynamic, collaborative environments that require innovation and teamwork.`
+export const summary = `Software Engineering graduate with practical experience in enterprise environments. In addition to software development, gained exposure to system deployment and end-user support. Possess a solid foundation in computer networking, operating systems, and IT infrastructure. Eager to transition into an IT Officer role and further develop expertise in technical support, system operations, and IT infrastructure administration while contributing to the reliability and efficiency of organizational IT services.`
 
 export const workExperience: WorkExperience[] = [
-  {
-    company: "MENT AUTOMATION COMPANY LIMITED",
-    period: "September 2025 - Present",
-    positions: [
-      {
-        title: "Full-stack Developer",
-        period: "September 2025 - Present",
-        responsibilities: [
-          "Collected and analyzed business requirements from manufacturing clients to design suitable software solutions",
-          "Developed and implemented production support software for factory operations and workflow optimization",
-          "Created statistical and management reports to improve production monitoring and decision-making",
-          "Deployed software systems and trained factory staff on operation procedures and best practices",
-          "Monitored system performance, provided maintenance, and delivered software updates based on customer needs",
-        ],
-      },
-    ],
+{
+  company: "MENT AUTOMATION COMPANY LIMITED",
+  period: "September 2025 - May 2026",
+  positions: [
+    {
+      title: "Full-stack Developer",
+      period: "September 2025 - May 2026",
+      responsibilities: [
+        "Analyzed business requirements from manufacturing clients and translated them into software solutions",
+        "Developed and maintained production support applications to optimize manufacturing workflows and daily operations",
+        "Designed and implemented reporting features to improve production monitoring and operational decision-making",
+        "Participated in software deployment, user onboarding, and operational support activities",
+        "Investigated and resolved software issues while providing enhancements based on customer feedback and business needs",
+      ],
+    },
+  ],
+},
+{
+  company: "CAPLIGO TECHNOLOGY AND COMMUNICATION COMPANY LIMITED",
+  period: "November 2023 - January 2025",
+  positions: [
+    {
+      title: "Backend Developer",
+      period: "October 2024 - January 2025",
+      responsibilities: [
+        "Maintained and enhanced backend systems for a large-scale commercial application built with Laravel",
+        "Developed new features and optimized existing modules to improve system performance and scalability",
+        "Collaborated with cross-functional teams to analyze requirements and deliver reliable software solutions",
+      ],
+    },
+    {
+      title: "Software Development Collaborator",
+      period: "March 2024 - September 2024",
+      responsibilities: [
+        "Collected and analyzed project data to support software development activities",
+        "Contributed to the development and delivery of small and medium-scale software projects",
+        "Coordinated project tasks to ensure quality standards and on-time delivery",
+        "Designed user interfaces with a focus on usability and user experience",
+      ],
+    },
+    {
+      title: "Software Developer Intern",
+      period: "November 2023 - February 2024",
+      responsibilities: [
+        "Performed bug fixing and code optimization to improve application stability and performance",
+        "Assisted in developing and maintaining WordPress and PHP-based applications",
+        "Supported testing and troubleshooting activities throughout the development lifecycle",
+      ],
+    },
+  ],
   },
-  {
-    company: "CAPLIGO TECHNOLOGY AND COMMUNICATION COMPANY LIMITED",
-    period: "November 2023 - January 2025",
-    positions: [
-          {
-        title: "Backend Developer",
-        period: "October 2024 - January 2025",
-        responsibilities: [
-          "Comprehended and optimized a large-scale software project for commercial purposes using Laravel.",
-          "Developed new features and maintained the backend systems of the project to ensure robust performance and scalability.",
-        ],
-      },
-            {
-        title: "Software Development Collaborator",
-        period: "March 2024 - September 2024",
-        responsibilities: [
-          "Collected and analyzed data to support projects.",
-          "Developed medium and small-scale projects to support larger projects.",
-          "Led the development of minor projects, ensuring quality and timely delivery.",
-          "Designed UX/UI for small to medium-scale projects, focusing on user-centric interfaces and seamless experiences.",
-        ],
-      },
-      {
-        title: "Software Developer Intern",
-        period: "November 2023 - February 2024",
-        responsibilities: [
-          "Improved bug fixing and code optimization to enhance software performance.",
-          "Assisted in the development of minor features using WordPress and PHP.",
-        ],
-      },
-
-
-    ],
-  },
-]
+];
 
 export const education: Education = {
   institution: "NHA TRANG UNIVERSITY",
@@ -138,4 +139,21 @@ export const additionalInfo: AdditionalInfo = {
   languages: "Vietnamese, English.",
   certifications: "Certificate of Participation in the School-Level MOSWCNTU2023 Competition.",
   awards: "Encouragement Award in the School-Level Olympic Informatics Competition 2023.",
+}
+
+export const sectionLabels: SectionLabels = {
+  summary: "SUMMARY",
+  workExperience: "WORK EXPERIENCE",
+  education: "EDUCATION",
+  personalProjects: "PERSONAL PROJECTS",
+  additionalInfo: "ADDITIONAL INFORMATION",
+  technologies: "Technologies:",
+  description: "Description:",
+  keyImprovements: "Key Improvements:",
+  programmingLanguages: "Programming Languages:",
+  frameworks: "Frameworks, Libraries and CMS:",
+  networking: "Networking:",
+  languages: "Languages:",
+  certifications: "Certifications:",
+  awards: "Awards/Activities:",
 }

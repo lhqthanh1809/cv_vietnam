@@ -12,7 +12,8 @@ import {
   education,
   personalProjects,
   additionalInfo,
-} from "@/data/cv-data.vi";
+  sectionLabels,
+} from "@/data/cv-data";
 import { forwardRef } from "react";
 
 const CVContent = forwardRef<HTMLDivElement>((_, ref) => {
@@ -25,11 +26,24 @@ const CVContent = forwardRef<HTMLDivElement>((_, ref) => {
       <CVHeader contactInfo={contactInfo} />
 
       <div className="p-8">
-        <CVSummary summary={summary} />
-        <CVWorkExperience workExperience={workExperience} />
-        <CVEducation education={education} />
-        <CVPersonalProjects projects={personalProjects} />
-        <CVAdditionalInfo additionalInfo={additionalInfo} />
+        <CVSummary summary={summary} label={sectionLabels.summary} />
+        <CVWorkExperience workExperience={workExperience} label={sectionLabels.workExperience} />
+        <CVEducation education={education} label={sectionLabels.education} />
+        {/* <CVPersonalProjects projects={personalProjects} labels={{
+          title: sectionLabels.personalProjects,
+          technologies: sectionLabels.technologies,
+          description: sectionLabels.description,
+          keyImprovements: sectionLabels.keyImprovements,
+        }} /> */}
+        <CVAdditionalInfo additionalInfo={additionalInfo} labels={{
+          title: sectionLabels.additionalInfo,
+          programmingLanguages: sectionLabels.programmingLanguages,
+          frameworks: sectionLabels.frameworks,
+          networking: sectionLabels.networking,
+          languages: sectionLabels.languages,
+          certifications: sectionLabels.certifications,
+          awards: sectionLabels.awards,
+        }} />
       </div>
     </div>
   );

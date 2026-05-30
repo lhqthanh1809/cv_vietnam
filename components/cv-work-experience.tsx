@@ -2,13 +2,14 @@ import type { WorkExperience } from "@/types/cv"
 
 interface CVWorkExperienceProps {
   workExperience: WorkExperience[]
+  label: string
 }
 
-export function CVWorkExperience({ workExperience }: CVWorkExperienceProps) {
+export function CVWorkExperience({ workExperience, label }: CVWorkExperienceProps) {
   return (
     <section className="mb-8">
       {/* WORK EXPERIENCE */}
-      <h2 className="text-2xl font-bold text-slate-800 mb-6 border-b-2 border-slate-200 pb-2">KINH NGHIỆM LÀM VIỆC</h2>
+      <h2 className="text-2xl font-bold text-slate-800 mb-6 border-b-2 border-slate-200 pb-2">{label}</h2>
 
       <div className="relative">
         {/* Timeline line */}

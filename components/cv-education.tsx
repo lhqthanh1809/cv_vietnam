@@ -2,13 +2,14 @@ import type { Education } from "@/types/cv"
 
 interface CVEducationProps {
   education: Education
+  label: string
 }
 
-export function CVEducation({ education }: CVEducationProps) {
+export function CVEducation({ education, label }: CVEducationProps) {
   return (
     <section className="mb-8">
       {/* EDUCATION */}
-      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">HỌC VẤN</h2>
+      <h2 className="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-slate-200 pb-2">{label}</h2>
 
       <div className="mb-4">
         <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-2">

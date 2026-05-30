@@ -20,8 +20,8 @@
   /* Reset body for A4 print */
   html,
   body {
-    width: 210mm;
-    height: 297mm;
+    width: 100%;
+    height: auto;
     margin: 0;
     padding: 0;
     background: white !important;
@@ -240,9 +240,9 @@
     height: 1.5mm !important;
   }
 
-  /* Optimize for single page if possible */
+  /* Allow breaking into multiple pages if needed */
   .cv-container {
-    page-break-inside: avoid;
+    page-break-inside: auto;
   }
 
   /* Ensure all colors print */

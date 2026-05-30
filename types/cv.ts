@@ -47,3 +47,22 @@ export interface AdditionalInfo {
   certifications: string
   awards: string
 }
+
+export interface SectionLabels {
+  summary: string
+  workExperience: string
+  education: string
+  personalProjects: string
+  additionalInfo: string
+  // Project sub-labels
+  technologies: string
+  description: string
+  keyImprovements: string
+  // Additional info sub-labels
+  programmingLanguages: string
+  frameworks: string
+  networking: string
+  languages: string
+  certifications: string
+  awards: string
+}
